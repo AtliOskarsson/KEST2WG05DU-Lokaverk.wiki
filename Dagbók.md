@@ -2,7 +2,6 @@
 **Atli**:
 * AD DS
 * DNS
-<br>
 
 **Erla**:
 * DHCP
@@ -10,11 +9,21 @@
 
 ## 20.4.2018
 **Atli**:
-<br>Sofandi
-<br>
-<br>**Erla**:
+* Sofandi
+
+**Erla**:
 * Setja inn Notendur
 * Gefa öllum notendum remote access
 * Tengja Domain við windows 8 vélarnar
 * Búa til 3 möppur, Sameign, Kennaradrif og Heimasvæði
 * Vinna í því að gera heimasvæði möppur fyrir alla, ekki alveg að virka en langt komið
+
+## 24.4.2018
+**Atli og Erla**:
+* Klára heimasvæði fyrir Nemendur
+* Setja upp Kennaradrifið og Sameign
+
+**Erla**:
+* Setja kvóta á heimasvæði nemenda
+* Búa til heimasvæði Kennara
+* Setja kvót á heimasvæði Kennara
