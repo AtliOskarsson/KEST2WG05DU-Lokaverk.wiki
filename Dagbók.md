@@ -15,5 +15,6 @@
 <br>**Erla**:
 * Setja inn Notendur
 * Gefa öllum notendum remote access
+* Tengja Domain við windows 8 vélarnar
 * Búa til 3 möppur, Sameign, Kennaradrif og Heimasvæði
 * Vinna í því að gera heimasvæði möppur fyrir alla, ekki alveg að virka en langt komið
