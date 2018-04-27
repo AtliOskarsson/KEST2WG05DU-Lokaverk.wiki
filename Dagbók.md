@@ -28,7 +28,7 @@
 * Búa til heimasvæði Kennara
 * Setja kvót á heimasvæði Kennara
 
-## 24.4.2018
+## 27.4.2018
 **Atli**:
 * Banna IE
 
