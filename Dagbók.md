@@ -31,6 +31,7 @@
 ## 27.4.2018
 **Atli**:
 * Banna IE
+* Setja upp Group Policy fyrir Google Chrome
 
 **Erla**:
 * Setja upp Chrome á tölvurnar
