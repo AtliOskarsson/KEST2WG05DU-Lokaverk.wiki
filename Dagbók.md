@@ -26,7 +26,7 @@
 **Erla**:
 * Setja kvóta á heimasvæði nemenda
 * Búa til heimasvæði Kennara
-* Setja kvót á heimasvæði Kennara
+* Setja kvóta á heimasvæði Kennara
 
 ## 27.4.2018
 **Atli**:
