@@ -27,3 +27,11 @@
 * Setja kvóta á heimasvæði nemenda
 * Búa til heimasvæði Kennara
 * Setja kvót á heimasvæði Kennara
+
+## 24.4.2018
+**Atli**:
+* Banna IE
+
+**Erla**:
+* Setja upp Chrome á tölvurnar
+* Gefa Kennurum admin aðgang að windows 8 vélunum
