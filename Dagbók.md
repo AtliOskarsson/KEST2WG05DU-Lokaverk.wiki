@@ -32,6 +32,7 @@
 **Atli**:
 * Banna IE
 * Setja upp Group Policy fyrir Google Chrome
+* Setja upphafsíður fyrir Kennara, tbr og UF
 
 **Erla**:
 * Setja upp Chrome á tölvurnar
