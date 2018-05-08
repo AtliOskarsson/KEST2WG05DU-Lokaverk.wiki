@@ -37,3 +37,12 @@
 **Erla**:
 * Setja upp Chrome á tölvurnar
 * Gefa Kennurum admin aðgang að windows 8 vélunum
+
+##04.05.2018
+**Atli og Erla**:
+* Vandamál kom upp, gátum ekki loggað okkur inn á windows 8 vélarnar. Tók pínu tíma að laga það
+* Bönnuðum Facebook og StackOverflow síðurnar í Google Chrome
+
+##08.05.2018
+**Atli og Erla**:
+*Kláruðum allt annað
